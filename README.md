@@ -1,10 +1,6 @@
-# options_risk_neutral_implied_PDF
+# Options risk neutral implied PDF
 
 Options are something beautiful. A non linear function that takes into account two values, the T and K. Is it thanks to this properties that its price has implicit the expected distribution of future prices.
-
-$$
-Call Payoff = \mathbb{E}^{\mathbb{Q}}[\max(S_T - K, 0)]
-$$
 
 The price of a European call option at time $t = 0$ under the risk-neutral measure $\mathbb{Q}$ is:
 
